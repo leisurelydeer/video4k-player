@@ -1,6 +1,6 @@
 # 4K 影视聚合 · idj1 在线内容源插件（FBZ）
 
-[![version](https://img.shields.io/badge/version-1.9.0-blue)](https://github.com/leisurelydeer/animerep-idj1)
+[![version](https://img.shields.io/badge/version-1.9.0-blue)](https://github.com/leisurelydeer/video4k-player)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 面向 **FBZ 在线内容源（idj1 / iDuanJu 兼容）** 的视频插件：**展示页（首页/分类/筛选/搜索）改用巨量影视 MacCMS 的真实分类树**（电影/电视剧/动漫/综艺/短剧/体育赛事/AI制作），播放优先接入 **多多影视 ZJ4K / CO4K 真 4K**；动漫共和国保留为榜单与 1080P 兜底线路。

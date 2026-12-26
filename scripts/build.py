@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'src')
 DIST = os.path.join(ROOT, 'dist')
 VERSION = '1.9.0'
-DOWNLOAD_BASE = os.environ.get('DOWNLOAD_BASE', 'https://raw.githubusercontent.com/leisurelydeer/animerep-idj1/main/dist')
+DOWNLOAD_BASE = os.environ.get('DOWNLOAD_BASE', 'https://raw.githubusercontent.com/leisurelydeer/video4k-player/main/dist')
 PLUGIN_ID = 'com.video4k.player'
 
 parts = ['secrets.generated.js', 'dduo.generated.js', 'crypto.js', 'client.js', 'resolver.js', 'dduo.js', 'juliang.js', 'index.js']
