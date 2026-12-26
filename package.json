@@ -1,0 +1,18 @@
+{
+  "name": "video4k-player-idj1",
+  "version": "1.9.0",
+  "private": true,
+  "type": "module",
+  "description": "4K 影视聚合 idj1 内容源：巨量影视分类展示 + 多多 ZJ4K/CO4K 4K 自动优选 + 动漫共和国 1080P 兜底",
+  "license": "MIT",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "check": "node --check dist/main.js",
+    "test": "node scripts/test.mjs",
+    "test:play": "node scripts/test_play.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Video4K"
+}

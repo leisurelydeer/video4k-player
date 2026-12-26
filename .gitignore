@@ -1,0 +1,20 @@
+# dependencies / env
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# build / local
+dist/zip/flat/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# tests / local secrets
+*.pem
+*.key
+config.local.*

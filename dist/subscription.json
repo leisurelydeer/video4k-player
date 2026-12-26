@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": "4K 影视聚合",
+  "updatedAt": "2026-12-25T00:00:00Z",
+  "packages": [
+    {
+      "id": "com.video4k.player",
+      "name": "4K 影视聚合",
+      "version": "1.9.0",
+      "type": "video",
+      "adult": false,
+      "downloadUrl": "https://raw.githubusercontent.com/leisurelydeer/animerep-idj1/main/dist/com.video4k.player-1.9.0.idjplugin",
+      "sha256": "b180805ed5026e0b40b79457ff1771023f64cf625527331d931a784cc1fa9add"
+    }
+  ]
+}
